@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: hsl(225, 100%, 94%);
+    font-family: 'Red Hat Display', sans-serif;
+}
+
+
+img.desenho-1 {
+    position: absolute;
+    top: 0;
+    z-index: -4;
+} 
+
+div.container {
+    display: flex;
+    flex-direction: column;
+    width: 490px;
+    background-color: #FFFFFF;
+    margin: 2em auto 0;
+    border-radius: 15px;
+}
+
+div.top img {
+    border-radius: 15px 15px 0 0;
+    width: 490px;
+}
+
+div.bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 4em;
+}
+
+h1 {
+    text-align: center;
+    color: #223350;
+}
+
+.p-first {
+    text-align: center;
+    line-height: 25px;
+    font-size: 19px;
+    color: hsl(224, 23%, 55%);
+}
+
+
+div.middle {
+    background-color: hsl(225, 100%, 98%);
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    padding: 1.8em;
+}
+
+
+h3 {
+    position: absolute;
+    left: 10vw;
+    top: 3vh;
+}
+
+p.p-middle {
+    position: absolute;
+    left: 10vw;
+    top: 6vh;
+    font-size: 19px;
+    color: hsl(224, 23%, 55%);
+}
+
+a.a-change {
+    color: hsl(245, 75%, 52%);
+    font-size: 18px;
+    position: absolute;
+    left: 31vw;
+    top: 5vh;
+}
+
+.a-change:hover {
+    text-decoration: none;
+    cursor: pointer;
+}
+
+a.a-accept {
+    text-align: center;
+    text-decoration: none;
+    font-size: 17px;
+    background-color: hsl(245, 75%, 52%);
+    color: #FFFFFF;
+    padding: 1em;
+    border-radius: 10px;
+    font-weight: 700;
+}
+
+.a-accept:hover {
+    background-color: hsl(245, 75%, 52%);
+    opacity: 0.7;
+}
+
+a.a-cancel {
+    text-decoration: none;
+    text-align: center;
+    font-size: 17px;
+    color: hsl(224, 23%, 55%);
+    font-weight: 700;
+}
+
+.a-cancel:hover {
+    color: hsl(223, 47%, 23%);
+    /* font-weight: 900; */
+}
